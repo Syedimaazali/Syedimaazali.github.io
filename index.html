@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syed Imaaz Ali — Software Engineer &amp; Aspiring MS in AI</title>
+  <meta name="description" content="Personal portfolio of Syed Imaaz Ali — Software Engineer (Applied AI &amp; Full-Stack), 2025 B.Tech CSE graduate from Hyderabad preparing for an MS in Artificial Intelligence.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://damncoolcoder.github.io/">
+  <meta property="og:title" content="Syed Imaaz Ali — Software Engineer &amp; Aspiring MS in AI">
+  <meta property="og:description" content="Software Engineer (Applied AI &amp; Full-Stack) building guardrailed LLM agents, multimodal AI workspaces, offline-first ERPs, and real-time computer vision systems.">
+  <meta property="og:image" content="https://damncoolcoder.github.io/assets/og-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Syed Imaaz Ali — Software Engineer &amp; Aspiring MS in AI">
+  <meta name="twitter:description" content="Software Engineer · Applied AI &amp; Full-Stack · 6 Production AI Systems · 5 Kaggle Writeups · Aspiring MS in AI.">
+  <meta name="twitter:image" content="https://damncoolcoder.github.io/assets/og-preview.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Syed Imaaz Ali",
+    "jobTitle": "Software Engineer (Applied AI & Full-Stack)",
+    "email": "mailto:imaaz2003@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hyderabad",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Lords Institute of Engineering and Technology (Osmania University)"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/syed-imaaz-ali-963048229/",
+      "https://github.com/Damncoolcoder",
+      "https://www.kaggle.com/imaazali"
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Real Video Audio Track -->
+  <audio id="bgMusic" src="bg-music.mp3?v=6" loop preload="auto" playsinline></audio>
+
+  <!-- Pure-Black 5-Stage Video Suspense Intro Overlay -->
+  <div id="load" role="dialog" aria-modal="true" aria-label="Intro animation">
+    <div class="load-glow" aria-hidden="true"></div>
+    <div id="sweepBeam" class="sweep-beam" aria-hidden="true"></div>
+
+    <div id="enterGate" class="enter-gate" hidden>
+      <span class="gate-orb" aria-hidden="true"></span>
+      <p class="mono gate-sub">SYED IMAAZ ALI</p>
+      <button type="button" id="enterWithSound" class="btn-red gate-btn">Tap to Enter</button>
+      <button type="button" id="enterMuted" class="mono gate-mute">Continue muted</button>
+    </div>
+
+    <div id="loadStage" class="load-stage">
+      <span id="ripple" class="impact-ripple" aria-hidden="true"></span>
+      <span id="exclBar" class="excl-bar" aria-hidden="true"></span>
+      <b id="loadTxt" aria-hidden="true">&nbsp;</b>
+      <span id="ball" aria-hidden="true"></span>
+    </div>
+
+    <button type="button" id="skipIntro" class="mono skip-intro-btn">Skip · Esc</button>
+  </div>
+
+  <!-- Minimal Sticky Black Navigation Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand" aria-label="Syed Imaaz Ali — Home">SYED IMAAZ ALI</a>
+
+      <div class="header-right">
+        <nav id="primaryNav" aria-label="Primary navigation">
+          <a href="#home" class="on">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Journey</a>
+          <a href="#play">Play</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button type="button" id="musicToggle" class="music-btn mono" aria-pressed="false" aria-label="Toggle background music" title="Toggle music (M)">
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="music-label">Sound</span>
+        </button>
+
+        <button type="button" id="menuToggle" class="menu-toggle mono" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+          Menu
+        </button>
+      </div>
+    </div>
+    <div id="bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- SECTION 1: HERO (Overhead rim spotlight + interactive & scroll-dispersing particle portrait + huge chrome PORTFOLIO) -->
+    <section id="home" aria-label="Hero and interactive particle portrait">
+      <div class="hero-rim-glow" aria-hidden="true"></div>
+      <canvas id="dots" role="img" aria-label="Black and white interactive particle portrait of Syed Imaaz Ali"></canvas>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+
+      <div class="wrap hero-overlay">
+        <h1 class="chrome">PORTFOLIO</h1>
+        <p class="hero-role"><strong>Software</strong> <em>Engineer</em> <span class="role-sep">·</span> <span class="role-ms">Applied AI &amp; Aspiring MS in AI</span></p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME — INTRO + 4-ROW TECH STACK MARQUEE -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="wrap about-split">
+        <div class="about-left rv">
+          <p class="micro-label">ABOUT ME</p>
+          <h2 id="about-heading" class="intro-title chrome">Intro</h2>
+        </div>
+
+        <div class="about-card rv">
+          <p id="scrollRevealText" class="intro-copy">
+            I'm Syed Imaaz Ali, an Applied AI &amp; Full-Stack Software Engineer and 2025 B.Tech CSE graduate (8.16/10 CGPA) from Lords Institute of Engineering and Technology, Osmania University in Hyderabad. I build offline-first AI applications, guardrailed LLM agents, and real-time computer vision systems — combining deterministic server-side rules, atomic transactions, and multimodal AI evaluation (RLHF, safety auditing, 4.5/5 Multimango rating) as I prepare to pursue an MS in Artificial Intelligence.
+          </p>
+          <div class="intro-metrics" aria-label="Key metrics">
+            <div><b>8.16<small>/10</small></b><span>B.Tech CSE CGPA</span></div>
+            <div><b>4.5<small>/5</small></b><span>Multimango Rating</span></div>
+            <div><b>109</b><span>Pytest Suite</span></div>
+            <div><b>EN · HI</b><span>Hyderabad, India</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Row Animated Infinite Stack Marquee ("THE STACK") -->
+      <div class="stack-band rv" aria-label="Technical stack">
+        <div class="wrap">
+          <p class="micro-label stack-label">THE STACK</p>
+        </div>
+
+        <div class="marquee-rows">
+          <div class="marquee-row" style="--dur:30s">
+            <div class="marquee-track">
+              <span>Python</span><span>FastAPI</span><span>Flask</span><span>TypeScript</span><span>Next.js 15</span><span>React</span><span>Node.js</span><span>Spring Boot</span><span>PostgreSQL</span><span>SQLite (WAL)</span><span>REST APIs</span><span>Zod</span>
+              <span>Python</span><span>FastAPI</span><span>Flask</span><span>TypeScript</span><span>Next.js 15</span><span>React</span><span>Node.js</span><span>Spring Boot</span><span>PostgreSQL</span><span>SQLite (WAL)</span><span>REST APIs</span><span>Zod</span>
+            </div>
+          </div>
+          <div class="marquee-row rev" style="--dur:34s">
+            <div class="marquee-track">
+              <span>Google Gemini API</span><span>Function Calling</span><span>JSON Schema</span><span>BM25 Doc RAG</span><span>SSE Streaming</span><span>RLHF</span><span>Preference Ranking</span><span>Safety Auditing</span><span>Multi-Turn Voice Eval</span><span>Multimodal OCR</span><span>AI Agents</span>
+              <span>Google Gemini API</span><span>Function Calling</span><span>JSON Schema</span><span>BM25 Doc RAG</span><span>SSE Streaming</span><span>RLHF</span><span>Preference Ranking</span><span>Safety Auditing</span><span>Multi-Turn Voice Eval</span><span>Multimodal OCR</span><span>AI Agents</span>
+            </div>
+          </div>
+          <div class="marquee-row" style="--dur:32s">
+            <div class="marquee-track">
+              <span>OpenCV</span><span>MediaPipe</span><span>Barcode CV Decoding</span><span>Frame Tracking</span><span>Bounding Boxes</span><span>Data Annotation</span><span>Demand Forecasting</span><span>Web Speech API</span><span>pynput</span>
+              <span>OpenCV</span><span>MediaPipe</span><span>Barcode CV Decoding</span><span>Frame Tracking</span><span>Bounding Boxes</span><span>Data Annotation</span><span>Demand Forecasting</span><span>Web Speech API</span><span>pynput</span>
+            </div>
+          </div>
+          <div class="marquee-row rev" style="--dur:36s">
+            <div class="marquee-track">
+              <span>Docker</span><span>Google Cloud Run</span><span>Render</span><span>pytest</span><span>QA Testing</span><span>Clerk Auth</span><span>Spring AI</span><span>Ollama</span><span>Multi-Provider Router</span><span>Offline-First ERP</span>
+              <span>Docker</span><span>Google Cloud Run</span><span>Render</span><span>pytest</span><span>QA Testing</span><span>Clerk Auth</span><span>Spring AI</span><span>Ollama</span><span>Multi-Provider Router</span><span>Offline-First ERP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SERVICES / WHAT I CAN DO (Right-aligned chrome heading + numbered full-width rows with red diagonal arrows) -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="wrap">
+        <div class="services-head rv">
+          <h2 id="services-heading" class="chrome">WHAT I<br>CAN DO</h2>
+        </div>
+
+        <div class="service-rows rv">
+          <details class="svc-row" open>
+            <summary>
+              <span class="svc-num">01</span>
+              <span class="svc-name">AGENTIC AI &amp; GUARDRAILED WORKFLOWS</span>
+              <span class="svc-arrow" aria-hidden="true">↘</span>
+            </summary>
+            <div class="svc-body">
+              <p>Structured JSON Schema + Zod LLM extraction, multi-step autonomous agent pipelines, hybrid BM25 + TF-IDF cited Doc RAG, and deterministic server-side rule enforcement (PayGuard R1–R8 fraud guard, AI Suite 2.0, Kirana ERP).</p>
+            </div>
+          </details>
+
+          <details class="svc-row">
+            <summary>
+              <span class="svc-num">02</span>
+              <span class="svc-name">AI / LLM EVALUATION &amp; RLHF SAFETY</span>
+              <span class="svc-arrow" aria-hidden="true">↘</span>
+            </summary>
+            <div class="svc-body">
+              <p>Preference ranking, safety auditing, hallucination triage, and multi-turn speech, video, image, and language model evaluation — backed by Innodata, Micro1, and a 4.5/5 Multimango quality rating.</p>
+            </div>
+          </details>
+
+          <details class="svc-row">
+            <summary>
+              <span class="svc-num">03</span>
+              <span class="svc-name">COMPUTER VISION &amp; REAL-TIME PERCEPTION</span>
+              <span class="svc-arrow" aria-hidden="true">↘</span>
+            </summary>
+            <div class="svc-body">
+              <p>On-device MediaPipe &amp; OpenCV hand-gesture control, client-side multi-frame barcode decoding, Gemini Vision supplier bill OCR with mandatory human confirmation, and frame-by-frame video/image annotation.</p>
+            </div>
+          </details>
+
+          <details class="svc-row">
+            <summary>
+              <span class="svc-num">04</span>
+              <span class="svc-name">FAULT-TOLERANT BACKEND &amp; FULL-STACK SYSTEMS</span>
+              <span class="svc-arrow" aria-hidden="true">↘</span>
+            </summary>
+            <div class="svc-body">
+              <p>Production Python (FastAPI, Flask), TypeScript (Next.js 15, React, Node.js), and Java Spring Boot AI engineering with multi-provider SSE auto-fallback routing, atomic SQLite/PostgreSQL transactions, Docker, Cloud Run, and 109+ automated pytest tests.</p>
+            </div>
+          </details>
+
+          <details class="svc-row">
+            <summary>
+              <span class="svc-num">05</span>
+              <span class="svc-name">MS IN AI RESEARCH &amp; COMMUNITY LEADERSHIP</span>
+              <span class="svc-arrow" aria-hidden="true">↘</span>
+            </summary>
+            <div class="svc-body">
+              <p>Preparing for an MS in Artificial Intelligence with research focus on LLM alignment, real-time vision, and dependable applied AI — complemented by academic advising at PW Vidyapeeth and leadership in CSI, E-Cell IIT Bombay, and Google Student Ambassador outreach.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FEATURED ENGINEERING (Alternating lit device mockups + bold/italic-serif stacked titles + verified GitHub/Kaggle links) -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="eng-head rv">
+          <p class="dot-eyebrow"><span class="red-dot" aria-hidden="true"></span>PRODUCTION SYSTEMS</p>
+          <h2 id="projects-heading" class="chrome">FEATURED<br>ENGINEERING</h2>
+        </div>
+
+        <div class="proj-list">
+          <!-- 01: Kirana Inventory ERP (Real Screenshot inside studio lit device frame!) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://kirana-inventory-erp-demo.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Kirana Inventory ERP Live Prototype">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/kirana_erp.png" alt="Kirana Inventory ERP live dashboard interface" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 01 — PRODUCTION RETAIL AI · KAGGLE WRITEUP</p>
+              <h3>
+                <a href="https://kirana-inventory-erp-demo.onrender.com/" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">KIRANA INVENTORY</span>
+                  <span class="t-serif">Retail ERP</span>
+                </a>
+              </h3>
+              <p class="proj-lead">Offline-first Indian retail ERP with CV barcode scanning &amp; Gemini Vision bill OCR.</p>
+              <p class="proj-desc">Built with Python, Flask, and SQLite featuring exact integer-paise atomic accounting, 15 backup-first migrations, 2-frame anti-noise camera barcode scanning, festival demand forecasting, FEFO expiry control, 2,000+ customer Udhaar Khata, 4 languages (EN/HI/TE/UR RTL), and 109 automated pytest tests.</p>
+              <div class="proj-tags">
+                <span>Python</span><span>Flask</span><span>SQLite</span><span>Gemini Vision</span><span>CV</span><span>109 Pytest</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://kirana-inventory-erp-demo.onrender.com/" target="_blank" rel="noopener noreferrer">Live Prototype ↗</a>
+                <a class="p-btn" href="https://www.kaggle.com/writeups/imaazali/kirana-inventory-erp-offline-billing-barcode-sc" target="_blank" rel="noopener noreferrer">Kaggle Case Study ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: InterviewCoach (Real Dark Mode Screenshot inside studio lit device frame!) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://interview-coach-6s3w.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open InterviewCoach Live App">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/interview_coach.png" alt="InterviewCoach AI mock interview studio dark mode interface" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 02 — MULTIMODAL AI STUDIO · GITHUB &amp; LIVE</p>
+              <h3>
+                <a href="https://interview-coach-6s3w.onrender.com" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">INTERVIEW</span>
+                  <span class="t-serif">Coach Studio</span>
+                </a>
+              </h3>
+              <p class="proj-lead">Voice-powered AI mock interviews with on-device MediaPipe perception.</p>
+              <p class="proj-desc">Free practice-only mock interview platform covering F-1 Visa, Software Engineering, Data Annotation, and HR tracks — engineered with React, FastAPI, SQLite, Gemini Flash-Lite, Browser Web Speech API, DS-160/Resume red-flag audits, and 60-second zero-API rapid-fire drills.</p>
+              <div class="proj-tags">
+                <span>React</span><span>FastAPI</span><span>Gemini Flash-Lite</span><span>MediaPipe</span><span>Web Speech</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://interview-coach-6s3w.onrender.com" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+                <a class="p-btn" href="https://damncoolcoder.github.io/InterviewCoach/" target="_blank" rel="noopener noreferrer">Demo Showcase ↗</a>
+                <a class="p-btn" href="https://github.com/Damncoolcoder/InterviewCoach" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: PayGuard — Invoice Fraud Detection Agent (Real UI Screenshot + Cloud Run & Render Live Demos + Video + Kaggle + GitHub) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://payguard-288487120530.asia-south1.run.app" target="_blank" rel="noopener noreferrer" aria-label="Open PayGuard Live Demo on Google Cloud Run">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/payguard.png" alt="PayGuard live Cloud Run interface showing Gemini 3.8 Flash status, FinTech KPI bar, 8 deterministic rules R1-R8, and invoice vs purchase order review" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 03 — GUARDRAILED FINTECH AI · LIVE DEMO &amp; KAGGLE WRITEUP</p>
+              <h3>
+                <a href="https://payguard-288487120530.asia-south1.run.app" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">PAYGUARD</span>
+                  <span class="t-serif">Invoice Fraud Detection Agent</span>
+                </a>
+              </h3>
+              <p class="proj-lead">Checks invoices against purchase orders and flags duplicates, changed bank accounts, and overbilling before payment.</p>
+              <p class="proj-desc">Powered by Gemini 3.8 Flash structured extraction, an 8-control deterministic compliance matrix (R1–R8) with masked bank diffing, a read-only 3-tool investigation agent with live English / हिंदी / తెలుగు explanations &amp; unsent verification email drafts, 1-click CSV audit export, and 20/20 passing Vitest tests — with a human making every final payment decision.</p>
+              <div class="proj-tags">
+                <span>TypeScript</span><span>React</span><span>Node.js</span><span>Gemini 3.8 Flash</span><span>Cloud Run</span><span>20 Vitest</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://payguard-288487120530.asia-south1.run.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a class="p-btn" href="https://payguard-invoice-fraud-agent.onrender.com" target="_blank" rel="noopener noreferrer">Render Mirror ↗</a>
+                <a class="p-btn" href="https://github.com/Damncoolcoder/PayGuard-invoice-fraud-agent/blob/main/docs/payguard-demo.mp4" target="_blank" rel="noopener noreferrer">Video Demo ↗</a>
+                <a class="p-btn" href="https://www.kaggle.com/competitions/gemini-4-sprints-hyderabad-edition/writeups/new-writeup-1798471717636" target="_blank" rel="noopener noreferrer">Kaggle Writeup ↗</a>
+                <a class="p-btn" href="https://github.com/Damncoolcoder/PayGuard-invoice-fraud-agent" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: AI Suite 2.0 — Multimodal AI Command Center (Real Screenshot + GitHub Repo + Kaggle Writeup) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://github.com/Damncoolcoder/ai-suite-2.0" target="_blank" rel="noopener noreferrer" aria-label="Open AI Suite 2.0 on GitHub">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/ai_suite.png" alt="AI Suite 2.0 Command Center dark-mode dashboard showing all 12 AI studios and multi-provider router" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 04 — MULTIMODAL AI WORKSPACE · 12 STUDIOS &amp; KAGGLE WRITEUP</p>
+              <h3>
+                <a href="https://github.com/Damncoolcoder/ai-suite-2.0" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">AI SUITE</span>
+                  <span class="t-serif">2.0 Command Center</span>
+                </a>
+              </h3>
+              <p class="proj-lead">12-studio multimodal AI workspace with 4-provider auto-fallback routing, Universal BYOK &amp; PDF BM25 RAG.</p>
+              <p class="proj-desc">Full-stack Next.js 15, TypeScript, Clerk, and Spring Boot AI (Java 17) platform uniting 12 specialized studios — SSE Chat + Vision + Hands-Free Voice, Live HTML/JS Code Sandbox, zero-dependency PDF + BM25 cited RAG, 3-step Autonomous Agent workflows, head-to-head Model Arena, Universal Smart Quiz, Podcast 2.0, Nano Banana Image, Google Lyria Song + 5-Track Synth (.WAV), and Ken Burns Video (.WebM) across Gemini 3.5, OpenAI, local Ollama, and Spring AI.</p>
+              <div class="proj-tags">
+                <span>Next.js 15</span><span>Spring AI</span><span>PDF BM25 RAG</span><span>Universal BYOK</span><span>SSE Streaming</span><span>Nano Banana</span><span>Google Lyria</span><span>Ollama</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://github.com/Damncoolcoder/ai-suite-2.0" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+                <a class="p-btn" href="https://www.kaggle.com/writeups/imaazali/ai-suite-2-0-multi-provider-multimodal-ai-workspa" target="_blank" rel="noopener noreferrer">Kaggle Writeup ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: GenAI Podcast Condenser v2.0 Studio (Live Demo + YouTube Video + Kaggle Writeup + GitHub Repo) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://genai-podcast-condenser-studio.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open GenAI Podcast Condenser v2.0 Studio Live Demo">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/podcast_condenser.png" alt="GenAI Podcast Condenser v2.0 Studio dark-mode interface showing executive brief and KPI compression metrics" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 05 — GENERATIVE AI STUDIO · LIVE DEMO &amp; KAGGLE WRITEUP</p>
+              <h3>
+                <a href="https://genai-podcast-condenser-studio.onrender.com" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">GENAI PODCAST</span>
+                  <span class="t-serif">Condenser v2.0</span>
+                </a>
+              </h3>
+              <p class="proj-lead">AI Podcast Intelligence Studio for structured briefs, interactive Mind Maps, Flow Charts &amp; ERD diagrams.</p>
+              <p class="proj-desc">Upgraded v2.0 Flask studio with GPT-4o-mini Map-Reduce chunking + offline Local Smart Engine, 5 condenser modes, Mermaid v11 visual maps (SVG/PNG export), clickable timestamped chapters, grounded Q&amp;A, Web Speech audio recaps, SQLite history, and a 9/9 passing QA suite.</p>
+              <div class="proj-tags">
+                <span>Python</span><span>Flask</span><span>GPT-4o-mini</span><span>Mermaid v11</span><span>Mind Maps</span><span>Offline Fallback</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://genai-podcast-condenser-studio.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a class="p-btn" href="https://youtu.be/l2-PjilTQuw" target="_blank" rel="noopener noreferrer">Video Demo ↗</a>
+                <a class="p-btn" href="https://www.kaggle.com/writeups/imaazali/genai-podcast-condenser-v2-0-studio-summaries-m" target="_blank" rel="noopener noreferrer">Kaggle Writeup ↗</a>
+                <a class="p-btn" href="https://github.com/Damncoolcoder/GenAI-Podcast-Condenser-Leveraging-Generative-AI-Techniques-To-Summarize-Podcasts" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06: Virtual Steering Wheel (Real Live Screenshot + Live Demo + 720p Video + Kaggle Writeup + GitHub Repo) -->
+          <article class="proj rv">
+            <a class="device-stage" href="https://virtual-steering-wheel-demo.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Open Virtual Steering Wheel Live Demo">
+              <div class="device-spotlight" aria-hidden="true"></div>
+              <div class="device-bezel">
+                <img src="assets/virtual_steering_wheel.png" alt="Virtual Steering Wheel real-time MediaPipe Hands live demo driving Neon Highway Racer" loading="lazy">
+              </div>
+              <div class="device-reflection" aria-hidden="true"></div>
+            </a>
+            <div class="proj-info">
+              <p class="proj-idx">// 06 — COMPUTER VISION · KAGGLE WRITEUP &amp; LIVE DEMO</p>
+              <h3>
+                <a href="https://virtual-steering-wheel-demo.onrender.com" target="_blank" rel="noopener noreferrer">
+                  <span class="t-bold">VIRTUAL STEERING</span>
+                  <span class="t-serif">Wheel CV</span>
+                </a>
+              </h3>
+              <p class="proj-lead">Real-time webcam hand-tracking steering wheel for browser &amp; PC racing games.</p>
+              <p class="proj-desc">Powered by MediaPipe Hands, OpenCV, Flask, and pynput — drives an in-built 60 FPS Neon Highway Racer with rotating cockpit HUD &amp; 720p demo video capture, any web racing game, or local PC titles via the Local PC Key Bridge.</p>
+              <div class="proj-tags">
+                <span>MediaPipe Hands</span><span>OpenCV</span><span>Flask</span><span>pynput</span><span>720p Capture</span>
+              </div>
+              <div class="proj-actions">
+                <a class="p-btn red" href="https://virtual-steering-wheel-demo.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                <a class="p-btn" href="https://virtual-steering-wheel-demo.onrender.com/demo.html" target="_blank" rel="noopener noreferrer">720p Video ↗</a>
+                <a class="p-btn" href="https://www.kaggle.com/writeups/imaazali/virtual-steering-wheel-real-time-hand-tracking-ga" target="_blank" rel="noopener noreferrer">Kaggle Writeup ↗</a>
+                <a class="p-btn" href="https://github.com/Damncoolcoder/virtual-steering-wheel" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Builds & Kaggle -->
+        <div class="more-builds rv">
+          <p class="micro-label">MORE BUILDS, KAGGLE &amp; ARCHIVES</p>
+          <div class="mini-grid">
+            <article class="mini-card">
+              <p class="proj-idx">// KAGGLE</p>
+              <h4>Kaggle Writeups &amp; Profile</h4>
+              <p>Technical architecture case studies and applied ML experiments published on Kaggle.</p>
+              <a class="mini-link" href="https://www.kaggle.com/imaazali" target="_blank" rel="noopener noreferrer">kaggle.com/imaazali ↗</a>
+            </article>
+            <article class="mini-card">
+              <p class="proj-idx">// JUPYTER · ML</p>
+              <h4>Prodigy InfoTech DS &amp; ML</h4>
+              <p>Five applied data-science and machine-learning implementations in Python and Jupyter.</p>
+              <a class="mini-link" href="https://github.com/Damncoolcoder/Prodigy-InfoTech" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+            </article>
+            <article class="mini-card">
+              <p class="proj-idx">// AI APP</p>
+              <h4>Plants &amp; Gardening AI</h4>
+              <p>AI assistant application built for plant care diagnostics and gardening guidance.</p>
+              <a class="mini-link" href="mailto:imaaz2003@gmail.com?subject=Plants%20%26%20Gardening%20AI%20Demo">Request Walkthrough ↗</a>
+            </article>
+            <article class="mini-card">
+              <p class="proj-idx">// B2B2C E-COMMERCE</p>
+              <h4>Pickles B2B2C Marketplace</h4>
+              <p>Dual-channel marketplace connecting pickle sellers with business and retail buyers.</p>
+              <a class="mini-link" href="mailto:imaaz2003@gmail.com?subject=Pickles%20B2B2C%20Marketplace%20Demo">Request Walkthrough ↗</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: JOURNEY (Experience, B.Tech CSE + MS in AI Milestone, Leadership) -->
+    <section id="journey" aria-labelledby="journey-heading">
+      <div class="wrap">
+        <div class="eng-head rv">
+          <p class="dot-eyebrow"><span class="red-dot" aria-hidden="true"></span>EXPERIENCE &amp; CREDENTIALS</p>
+          <h2 id="journey-heading" class="chrome">JOURNEY</h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="rv">
+            <p class="micro-label col-lbl">WORK EXPERIENCE</p>
+            <div class="tl">
+              <article class="tl-item current">
+                <p class="tl-date">CURRENT</p>
+                <h4>Academic Advisor</h4>
+                <p class="tl-org">PW Vidyapeeth, Shaikhpet</p>
+                <p class="tl-desc">Student academic advising, structured educational counselling, and outreach support.</p>
+              </article>
+              <article class="tl-item current">
+                <p class="tl-date">SEP 2026 – PRESENT</p>
+                <h4>Data Annotation Freelancer</h4>
+                <p class="tl-org">Micro1</p>
+                <p class="tl-desc">High-accuracy multimodal data annotation and quality evaluation across vision and language tasks.</p>
+              </article>
+              <article class="tl-item">
+                <p class="tl-date">DEC 2025 – AUG 2026</p>
+                <h4>AI/LLM Analyst</h4>
+                <p class="tl-org">Innodata</p>
+                <p class="tl-desc">RLHF preference ranking, safety auditing, and multi-turn speech and language model evaluation.</p>
+              </article>
+              <article class="tl-item">
+                <p class="tl-date">JUL – SEP 2024</p>
+                <h4>SOC Analyst Intern</h4>
+                <p class="tl-org">Huntmatrix</p>
+                <p class="tl-desc">Security operations monitoring, incident triage, and system integrity analysis.</p>
+              </article>
+              <article class="tl-item">
+                <p class="tl-date">2024</p>
+                <h4>AI Chatbot Developer Intern</h4>
+                <p class="tl-org">Full Stack Academy</p>
+                <p class="tl-desc">Built conversational AI chatbot workflows and Python backend integrations.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="rv">
+            <p class="micro-label col-lbl">EDUCATION &amp; ACADEMIC PATH</p>
+            <div class="edu-card">
+              <p class="tl-date">GRADUATED 2025 · UNDERGRADUATE</p>
+              <h4>B.Tech in Computer Science &amp; Engineering</h4>
+              <p class="tl-org">Lords Institute of Engineering and Technology (Osmania University)</p>
+              <div class="edu-pills">
+                <span class="pill-red">CGPA 8.16 / 10</span>
+                <span class="pill-dark">Hyderabad, India</span>
+              </div>
+              <div class="edu-next">
+                <p class="tl-date">NEXT MILESTONE</p>
+                <p>Preparing for <strong>MS in Artificial Intelligence</strong> — deepening research and engineering in LLM alignment, guardrailed agents, and real-time computer vision.</p>
+              </div>
+            </div>
+
+            <p class="micro-label col-lbl" style="margin-top:34px">LEADERSHIP &amp; COMMUNITY</p>
+            <div class="lead-list">
+              <article class="lead-row"><span>01</span><div><h4>Computer Society of India (CSI)</h4><p>Active technical chapter member driving peer engineering initiatives.</p></div></article>
+              <article class="lead-row"><span>02</span><div><h4>E-Cell, IIT Bombay</h4><p>Entrepreneurship community engagement and student innovation outreach.</p></div></article>
+              <article class="lead-row"><span>03</span><div><h4>Google Student Ambassador</h4><p>Campus technology outreach, workshops, and student developer community building.</p></div></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: PLAY — EXACT DESTRUCTIBLE 5X7 ASCII BITMAP FONT MATRIX BRICK BREAKER -->
+    <section id="play" aria-labelledby="play-heading">
+      <div class="wrap play-wrap">
+        <div class="play-head rv">
+          <p class="dot-eyebrow center"><span class="red-dot" aria-hidden="true"></span>INTERACTIVE ARCADE SHOWCASE</p>
+          <h2 id="play-heading" class="chrome">BREAK IT IF YOU CAN</h2>
+          <p class="play-sub">Break the barrier. Autonomous, resilient AI systems. Move your mouse, finger, or arrow keys to control the paddle.</p>
+        </div>
+
+        <div class="arcade-wrap rv">
+          <div class="arcade-top">
+            <div class="matrix-title">
+              <span class="mono">DESTRUCTIBLE 5X7 ASCII BITMAP FONT MATRIX</span>
+              <span class="matrix-bar" aria-hidden="true"><i id="matrixProgress"></i></span>
+            </div>
+            <div class="balls-hud" aria-label="Remaining balls">
+              <span class="mono">BALLS</span>
+              <span id="ballPips" class="ball-pips"><i></i><i></i><i></i></span>
+            </div>
+          </div>
+
+          <canvas id="game" width="840" height="470" tabindex="0" aria-label="Brick breaker game spelling AI THAT SHIPS. Click or press Space to launch, move mouse, finger, or left and right arrow keys to control the paddle."></canvas>
+
+          <div class="arcade-bottom">
+            <div class="word-stat">
+              <span class="mono">AI THAT</span>
+              <strong id="gRow1">0</strong>
+            </div>
+            <div class="word-stat">
+              <span class="mono">SHIPS</span>
+              <strong id="gRow2">0</strong>
+            </div>
+            <button type="button" id="gAction" class="btn-red arcade-btn">LAUNCH MATRIX</button>
+            <div class="score-pill" title="Score">
+              <strong id="gScore">0</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CONTACT — EXACT "LET'S BUILD INTELLIGENT SYSTEMS." LAYOUT -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap contact-grid">
+        <div class="contact-left rv">
+          <p class="dot-eyebrow"><span class="red-dot" aria-hidden="true"></span>OPEN TO AI ROLES &amp; MS IN AI COLLABORATIONS</p>
+          <h2 id="contact-heading" class="contact-title">
+            <span>LET'S BUILD</span>
+            <em class="fire-italic">INTELLIGENT</em>
+            <span>SYSTEMS.</span>
+          </h2>
+          <p class="contact-sub">
+            Available for Applied AI Engineering, full-stack Python/TypeScript roles, MS in AI research collaborations, and production AI system builds.
+          </p>
+          <div class="contact-ctas">
+            <a class="btn-red" href="mailto:imaaz2003@gmail.com">Send an email ↗</a>
+            <button type="button" class="btn-outline" id="copy">Copy email</button>
+          </div>
+          <p id="copyStatus" class="mono copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="contact-card rv">
+          <a class="c-row c-link-row" href="mailto:imaaz2003@gmail.com">
+            <div>
+              <span class="c-lbl">EMAIL</span>
+              <span class="c-val">imaaz2003@gmail.com</span>
+            </div>
+            <span class="c-arr" aria-hidden="true">↗</span>
+          </a>
+
+          <div class="c-row">
+            <span class="c-lbl">BASED IN</span>
+            <span class="c-val">Hyderabad, India</span>
+          </div>
+
+          <div class="c-row">
+            <span class="c-lbl">FOCUS</span>
+            <span class="c-val">Applied AI · LLM Evaluation · Guardrailed Agents · MS in AI</span>
+          </div>
+
+          <div class="c-row">
+            <span class="c-lbl">ELSEWHERE</span>
+            <div class="icon-row">
+              <a class="social-pill" href="https://www.linkedin.com/in/syed-imaaz-ali-963048229/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Syed Imaaz Ali">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21h-4V9Z"/></svg>
+                <span>LinkedIn</span>
+                <span class="s-arr" aria-hidden="true">↗</span>
+              </a>
+              <a class="social-pill" href="https://github.com/Damncoolcoder" target="_blank" rel="noopener noreferrer" aria-label="GitHub — Damncoolcoder">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                <span>GitHub</span>
+                <span class="s-arr" aria-hidden="true">↗</span>
+              </a>
+              <a class="social-pill" href="https://www.kaggle.com/imaazali" target="_blank" rel="noopener noreferrer" aria-label="Kaggle — imaazali">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M6.5 3h3v9.2L15.8 6h3.8l-6.5 6.4L19.9 21h-3.8l-5.3-6.8-1.3 1.3V21h-3V3Z"/></svg>
+                <span>Kaggle</span>
+                <span class="s-arr" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© 2026 Syed Imaaz Ali. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="portrait-data.js?v=8"></script>
+  <script src="app.js?v=8"></script>
+</body>
+</html>
